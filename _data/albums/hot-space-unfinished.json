@@ -3,7 +3,7 @@
   "artist": "Queen",
   "year": 1982,
   "cover_art": "assets/images/covers/hotspace.jpeg",
-  "reviewed": "2026-05-27",
+  "reviewed": "2025-06-19",
   "songs": [
     {
       "title": "Staying Power",
@@ -25,9 +25,45 @@
     },
     {
       "title": "Body Language",
+      "score": 2,
+      "cover": false,
+      "notes": "Initially, I was way too generous with my 2025 review. Dec 2026 me isn't going to be..this song SUCKS, it is the absolute worst song in Queens Catalog! Nothing can save this song..nothing really can. "
+    },
+    {
+      "title": "Action This Day",
       "score": 4,
       "cover": false,
-      "notes": "The bassline comes off as kind of cheesy. This track feels like a good idea with bad execution, it sounds much better live, which makes it frustrating to think about what could have been. The song already isn’t great, so the length doesn’t do it any favors. It’s not unbearable on a first listen, but I’d definitely skip it next time."
+      "notes": "This one’s hard to describe, it just feels like… music. The drum pattern and melody are super simple, and while the synth flutters are nice, I’m not a fan of the sax lead. You can hear a lot more of Roger on this one, which is cool, but it’s just decent overall. Wouldn’t put it on just to listen to."
+    },
+    {
+      "title": "Put Out The Fire",
+      "score": 8,
+      "cover": false,
+      "notes": "Definitely has a groove, and the drum part is solid. The ending feels a bit abrupt, but the harmonies are great."
+    },
+    {
+      "title": "Life Is Real (Song for Lennon)",
+      "score": 7,
+      "cover": false,
+      "notes": "I’m a fan of this one. I wish they had kept the original \"cum stains on my pillow\" lyric, but oh well. The guitar work is really nice, it kind of gives me Made in Heaven solo album vibes."
+    },
+    {
+      "title": "Calling All Girls",
+      "score": 6,
+      "cover": false,
+      "notes": "The acoustic guitar is a highlight. Another track that’s hard to put into words, it’s not bad, and I wouldn’t mind hearing it again, but it doesn’t stand out much."
+    },
+    {
+      "title": "Las Palabras de Amor (The Words of Love)",
+      "score": 7,
+      "cover": false,
+      "notes": "Starts off with some nice synth flutters and blends into layered guitars beautifully. It gives off Liar vibes, and I think it’s really cool that the band learned a bit of Spanish just for this song. That extra effort adds to the uniqueness. Brian’s guitar solo works well with the synths (or vice versa?). It reminds me of a mix between Liar and Sail Away Sweet Sister. Solid track with a nice little outro."
+    },
+    {
+      "title": "Cool Cat ",
+      "score": 6,
+      "cover": false,
+      "notes": "This one is a JAM. Feels like a funky jam band track, and the synth pairs really well with Deacon’s guitar. Originally, this was supposed to feature Bowie, but honestly, I don’t think his vocals would’ve fit. This song was made for Freddie, and it works perfectly as is."
     },
     {
       "title": "Under Pressure",
