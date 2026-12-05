@@ -2,9 +2,9 @@
   "title": "With the Beatles",
   "artist": "The Beatles",
   "year": 1963,
-  "cover_art": "",
+  "cover_art": "assets/images/covers/With_the_Beatles.png",
   "reviewed": "2026-12-05",
-  "intro": "",
+  "intro": "Note: Unlike other albums I've ranked, I won't be scoring this one on its mixing. By this point, the way albums were mixed was changing drastically, and there are just too many different versions out there.",
   "songs": [
     {
       "title": "It Won't Be Long",
