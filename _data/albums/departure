@@ -1,0 +1,83 @@
+{
+  "title": "Departure",
+  "artist": "Journey",
+  "year": 1980,
+  "cover_art": "",
+  "reviewed": "2026-12-05",
+  "intro": "Note: I'm only scoring the original 12-song album. The bonus tracks on the 2006 reissue (\"Natural Thing\" and \"Little Girl\") aren't counted.",
+  "songs": [
+    {
+      "title": "Any Way You Want It",
+      "score": 9,
+      "cover": false,
+      "notes": "The album's opener, and obviously one of the most famous songs in Journey's catalog. It's a pretty good song, and I don't have much else to say. The guitar work is incredible, and I like the Hammond organ."
+    },
+    {
+      "title": "Walks Like a Lady",
+      "score": 7,
+      "cover": false,
+      "notes": "Not at all what I was expecting, but I really like this one. It's definitely interesting to hear Journey's take on the blues, and it works really well."
+    },
+    {
+      "title": "Someday Soon",
+      "score": 8,
+      "cover": false,
+      "notes": "Holy, this song is SO GOOD. I love the syncopated accents throughout."
+    },
+    {
+      "title": "People and Places",
+      "score": 7,
+      "cover": false,
+      "notes": "The intro gives off strong prog vibes, and I can't complain. The whole song has a calm-before-the-storm feel. I don't really care for the vocals on this one, but I LOVE the instrumental."
+    },
+    {
+      "title": "Precious Time",
+      "score": 7,
+      "cover": false,
+      "notes": "It reminds me a lot of \"Some Day One Day\" from Queen II (which I promise I'll review soon!). The harmonica adds some nice blues flavor. I like it."
+    },
+    {
+      "title": "Where Were You",
+      "score": 8,
+      "cover": false,
+      "notes": "I'm just starting to realize how many amazing songs Journey has in their catalog. This one gives me Meat Loaf or AC/DC vibes."
+    },
+    {
+      "title": "I'm Cryin'",
+      "score": 9,
+      "cover": false,
+      "notes": "The guitar solo on this one is insane, and definitely not what I was expecting from a song with a name like that."
+    },
+    {
+      "title": "Line of Fire",
+      "score": 7,
+      "cover": false,
+      "notes": "So far, every song has been one I could add to a playlist, and that doesn't stop with this one. The guitar riff is very catchy, and the solo reminds me of some Van Halen-type stuff."
+    },
+    {
+      "title": "Departure",
+      "score": 6,
+      "cover": false,
+      "notes": "THEY SAID THE TITLE!!! All jokes aside, there's not much to say about this one. It mostly serves as an intro to the next song, and not much stands out."
+    },
+    {
+      "title": "Good Morning Girl",
+      "score": 6,
+      "cover": false,
+      "notes": "An alright song, but not much really stands out. The strings are pretty cool, though."
+    },
+    {
+      "title": "Stay Awhile",
+      "score": 6,
+      "cover": false,
+      "notes": "Sadly, another weak one, which sucks, because I was really hoping this album would beat A Night at the Opera. The key changes are nice, but it's just not my jam."
+    },
+    {
+      "title": "Homemade Love",
+      "score": 7,
+      "cover": false,
+      "notes": "Not much to say on this one either. It's an alright closer, but I can't think of much that stands out."
+    }
+  ],
+  "overall": ""
+}
