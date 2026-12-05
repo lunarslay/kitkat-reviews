@@ -2,7 +2,7 @@
   "title": "Departure",
   "artist": "Journey",
   "year": 1980,
-  "cover_art": "",
+  "cover_art": "assets/images/covers/Journey_Departure.jpg",
   "reviewed": "2026-12-05",
   "intro": "Note: I'm only scoring the original 12-song album. The bonus tracks on the 2006 reissue (\"Natural Thing\" and \"Little Girl\") aren't counted.",
   "songs": [
@@ -78,6 +78,5 @@
       "cover": false,
       "notes": "Not much to say on this one either. It's an alright closer, but I can't think of much that stands out."
     }
-  ],
-  "overall": ""
+  ]
 }
