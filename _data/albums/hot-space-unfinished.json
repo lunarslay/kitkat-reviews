@@ -1,0 +1,40 @@
+{
+  "title": "Hot Space (Unfinished)",
+  "artist": "Queen",
+  "year": 1982,
+  "cover_art": "assets/images/covers/hotspace.jpeg",
+  "reviewed": "2026-05-27",
+  "songs": [
+    {
+      "title": "Staying Power",
+      "score": 8,
+      "cover": false,
+      "notes": "Huge fan of the bassline and the horn section. It’s got great energy, though it does go on a bit longer than I’d like. Still, a solid track."
+    },
+    {
+      "title": "Dancer",
+      "score": 6,
+      "cover": false,
+      "notes": "Not really into the bass synth on this one. The guitar is good, but the cymbals are way too loud and hissy, often distorting the mix. The ending especially feels like there’s too much going on, loud cymbals, tambourines, everything clashing together."
+    },
+    {
+      "title": "Back Chat",
+      "score": 7,
+      "cover": false,
+      "notes": "Strong opening with a catchy guitar line, and the keys sound great too. I do wish Freddie had used a pop filter or that the 2011 remaster had some de-essing. The percussion breakdown in the middle feels unnecessary, and like a lot of tracks on this album, it runs a bit long. Otherwise, a decent listen."
+    },
+    {
+      "title": "Body Language",
+      "score": 4,
+      "cover": false,
+      "notes": "The bassline comes off as kind of cheesy. This track feels like a good idea with bad execution, it sounds much better live, which makes it frustrating to think about what could have been. The song already isn’t great, so the length doesn’t do it any favors. It’s not unbearable on a first listen, but I’d definitely skip it next time."
+    },
+    {
+      "title": "Under Pressure",
+      "score": 9,
+      "cover": false,
+      "notes": "Easily the most well-known track on Hot Space, and for good reason. The difference in play counts between this and the rest of the album says it all. A classic Queen song that you really can’t go wrong with. Bowie’s vocals complement Freddie’s beautifully, and the structure is brilliant. Each section feels like its own song, starting with a simple intro, moving into a smooth and slow part, then a full-on rock drop, before returning to the opening feel and quietly closing out with the snaps. Easily one of the strongest tracks here."
+    }
+  ],
+  "overall": "Hot Space is a pretty mid album, to be honest. There are only a few standout tracks, and I definitely wouldn’t listen to the whole thing again. That being said, it’s a unique departure from Queen’s usual rock sound, leaning more into funk and dance influences."
+}
