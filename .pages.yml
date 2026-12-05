@@ -1,0 +1,112 @@
+media:
+  - name: covers
+    label: Album covers
+    input: assets/images/covers
+    output: assets/images/covers
+  - name: artists
+    label: Artist photos
+    input: assets/images/artists
+    output: assets/images/artists
+
+content:
+  - name: albums
+    label: Albums
+    type: collection
+    path: _data/albums
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: title
+      fields: [title, artist, year]
+    fields:
+      - name: title
+        label: Album title
+        type: string
+        required: true
+      - name: artist
+        label: Artist
+        description: Add the artist under "Artists" first if they aren't in this list.
+        type: reference
+        required: true
+        options:
+          collection: artists
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: name
+      - name: year
+        label: Release year
+        type: number
+      - name: cover_art
+        label: Album cover
+        type: image
+        options:
+          media: covers
+      - name: reviewed
+        label: Date reviewed
+        description: Used for the "Recently reviewed" sort.
+        type: date
+      - name: intro
+        label: Note before the songs (optional)
+        type: text
+      - name: songs
+        label: Songs (in track order)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Song title
+            type: string
+            required: true
+          - name: score
+            label: Score (out of 10)
+            type: number
+            required: true
+            options:
+              min: 0
+              max: 10
+          - name: cover
+            label: This song is a cover
+            type: boolean
+          - name: notes
+            label: Notes
+            type: text
+      - name: overall
+        label: Overall opinion
+        type: text
+
+  - name: artists
+    label: Artists
+    type: collection
+    path: _data/artists
+    format: json
+    filename: "{primary}.json"
+    view:
+      primary: name
+      fields: [name]
+    fields:
+      - name: name
+        label: Artist name
+        type: string
+        required: true
+      - name: image
+        label: Artist photo
+        type: image
+        options:
+          media: artists
+      - name: bio
+        label: Short blurb (optional)
+        type: text
+
+  - name: site
+    label: Home page text
+    type: file
+    path: _data/site.json
+    format: json
+    fields:
+      - name: title
+        label: Site title
+        type: string
+      - name: intro
+        label: Intro paragraph
+        description: Wrap a word in *asterisks* to make it italic.
+        type: text
