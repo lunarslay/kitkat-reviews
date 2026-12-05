@@ -1,0 +1,8 @@
+---
+layout: null
+---
+{
+  "site": {{ site.data.site | jsonify }},
+  "artists": {{ site.data.artists | jsonify }},
+  "albums": {{ site.data.albums | jsonify }}
+}

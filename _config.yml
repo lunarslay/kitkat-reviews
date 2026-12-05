@@ -1,0 +1,7 @@
+title: KitKat Reviews
+description: Album and song rankings, with my (sometimes really bad) opinions.
+
+# Files GitHub Pages should not publish
+exclude:
+  - README.md
+  - scripts

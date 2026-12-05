@@ -1,0 +1,95 @@
+{
+  "title": "Please Please Me",
+  "artist": "The Beatles",
+  "year": 1963,
+  "cover_art": "",
+  "reviewed": "2026-12-04",
+  "intro": "Note: Unlike other albums I've ranked, I won't be scoring this one on its mixing. By this point, the way albums were mixed was changing drastically, and there are just too many different versions out there.",
+  "songs": [
+    {
+      "title": "I Saw Her Standing There",
+      "score": 8,
+      "cover": false,
+      "notes": "The literal opening song of the album: hard to forget, and hard not to like. The lyrics might be a little generic, but that's an issue with this whole album. A great way to kick things off."
+    },
+    {
+      "title": "Misery",
+      "score": 4,
+      "cover": false,
+      "notes": "Honestly, pretty forgettable. Nothing in this song really stands out to me, and it feels like filler. It's hard for it to compete with most of this album."
+    },
+    {
+      "title": "Anna (Go to Him)",
+      "score": 5,
+      "cover": true,
+      "notes": "Same issues as \"Misery,\" though this one is slightly more memorable to me. A lot of Beatles songs that weren't hits have this problem: they sound like watered-down, forgettable versions of the big songs, since they all share that same sound."
+    },
+    {
+      "title": "Chains",
+      "score": 5,
+      "cover": true,
+      "notes": "Man, does this album take a huge dip right after a high point. Hopefully the next song brings things back up (totally not foreshadowing)."
+    },
+    {
+      "title": "Boys",
+      "score": 6,
+      "cover": true,
+      "notes": "We're finally getting somewhere, even if it took three songs. Ringo really has a thing for boys... This song makes a great first impression for Ringo Starr and has me confident he's a heterosexual male!"
+    },
+    {
+      "title": "Ask Me Why",
+      "score": 6,
+      "cover": false,
+      "notes": "Our first direct love song (counting love songs WILL be a theme in this and future rankings). With that said, the direct mention of \"misery\" is cute, though I was really hoping John would say \"I love boys\" right afterward as well."
+    },
+    {
+      "title": "Please Please Me",
+      "score": 9,
+      "cover": false,
+      "notes": "One of my favorite songs on the whole album. The harmonies really do something for me here, and while I normally don't care for harmonica in Beatles songs, it really works on this one. If I were 14 in the 1960s, this would be the song that convinced me the Beatles were going somewhere."
+    },
+    {
+      "title": "Love Me Do",
+      "score": 6,
+      "cover": false,
+      "notes": "This score is only this high because it's a staple Beatles song, and I'm being very generous. It's the second direct love song on the album, and in my opinion it's not nearly as good as \"Ask Me Why.\" It's a pretty weak song overall. Also worth noting: it's one of the few mono tracks on the album, because the original session tapes were lost."
+    },
+    {
+      "title": "P.S. I Love You",
+      "score": 2,
+      "cover": false,
+      "notes": "Love song number three, and it's so uninspired that it's hard to believe Paul wrote it. \"You, you, you\"? Come on, Paul. Neither the song nor the lyrics are any good. In my opinion, this is the worst song on the album. It's also one of the few mono tracks."
+    },
+    {
+      "title": "Baby It's You",
+      "score": 4,
+      "cover": true,
+      "notes": "I can't say I'm a big fan of this one. I guess it's okay, but I wouldn't relisten to it, and I don't even know why I don't like it. The \"cha-la-la-la-la\" gets a little annoying, though the bells are cool."
+    },
+    {
+      "title": "Do You Want to Know a Secret",
+      "score": 8,
+      "cover": false,
+      "notes": "Finally picking back up. It's a staple and a classic for a reason: it's a really good song. Not much else to say."
+    },
+    {
+      "title": "A Taste of Honey",
+      "score": 7,
+      "cover": true,
+      "notes": "Not a bad song at all. I really like it, so I don't know why I forget about it so often. It has some huge peaks to compete with, including some of the band's most famous songs, so it's hard for it to stand out. Ending on a major chord is a cool touch."
+    },
+    {
+      "title": "There's a Place",
+      "score": 7,
+      "cover": false,
+      "notes": "The harmonies remind me of \"Please Please Me,\" but they're ever so slightly less well executed. Come to think of it, this is basically just a different version of \"Please Please Me.\""
+    },
+    {
+      "title": "Twist and Shout",
+      "score": 8,
+      "cover": true,
+      "notes": "No 10/10s this time, but this one comes slightly closer than the rest. It's an iconic staple, and I'd argue it's the most influential track here besides \"Love Me Do\" (or maybe tied with it). A great note to close on."
+    }
+  ],
+  "overall": "This album has some high points, one or two low points, and a lot of forgettable middle ground. It feels like the Beatles made a bunch of similar songs and counted on a few of them becoming hits. That worked, but as a result, most of the album is forgettable."
+}
