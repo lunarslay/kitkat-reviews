@@ -2,9 +2,8 @@
   "title": "Van Halen II",
   "artist": "Van Halen",
   "year": 1979,
-  "cover_art": "",
+  "cover_art": "assets/images/covers/Van_Halen_-_Van_Halen_II.jpg",
   "reviewed": "2026-12-06",
-  "intro": "",
   "songs": [
     {
       "title": "You're No Good",
